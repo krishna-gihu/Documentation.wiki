@@ -1,4 +1,4 @@
-'''python 
+'''c
 
 #include <stdio.h>    
 int main()    
