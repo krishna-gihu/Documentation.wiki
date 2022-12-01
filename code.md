@@ -1,4 +1,5 @@
 '''C 
+
 #include <stdio.h>    
 int main()    
 {    
@@ -15,4 +16,6 @@ int main()
     }      
     printf("Sum of all the elements of an array: %d", sum);    
     return 0;    
-}    '''
+}    
+
+'''
