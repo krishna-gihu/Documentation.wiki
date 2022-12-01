@@ -1,4 +1,4 @@
-'''c
+```c
 
 #include <stdio.h>    
 int main()    
@@ -15,7 +15,6 @@ int main()
        sum = sum + arr[i];    
     }      
     printf("Sum of all the elements of an array: %d", sum);    
-    return 0;    
-}    
-
-'''
+    return 0;
+}
+```
